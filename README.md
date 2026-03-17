@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy Alonso Morales 👋
 
-<!--
-**alonso-v98/alonso-v98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mí
+Soy Tecnólogo en Informática Biomédica con enfoque a búsqueda y solución de problemas en diversas áreas. Actualmente soy aspirante a Desarrollador Full Stack, buscando unir mi experiencia con el mundo del desarrollo de software para crear soluciones eficientes.
 
-Here are some ideas to get you started:
+## Actualmente
+- 🎓 Estudio en el bootcamp de Generation.
+- 💻 Estoy aprendiendo desarrollo web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías que estoy aprendiendo
+- 📋 **HTML5** 
+- 🎨 **CSS3** 
+- ⚡ **JavaScript** 
+- 🛠️ **Git y GitHub** 
+
+## Meta
+Mi meta es consolidarme como un profesional integral que sirva de puente entre la tecnología y las necesidades de las personas. Aspiro a ser una herramienta en el desarrollo, y mejoras, de software que agilicen procesos críticos, permitiendo que las atenciones sean más rápidas, precisas y humanas.
+
+## Mensaje personal
+"Usa tu pasado para fortalecer tu presente y construir un mejor futuro."🌱
+
+---
+⭐ *Gracias por visitar mi perfil.*
